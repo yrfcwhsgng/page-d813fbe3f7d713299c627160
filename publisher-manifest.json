@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0d03659f0e92f3e90dd05a59",
+  "owner": "yrfcwhsgng",
+  "repo": "page-d813fbe3f7d713299c627160",
+  "title": "VC喵",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d813fbe3f7d713299c627160",
+      "a": "VC喵",
+      "b": "稳定全球clash加速器",
+      "entity": "VC喵",
+      "brand": "VC喵",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "961cca06c6a87168dfdd9619d7eec03a430c9d1820811a5ce9459ac54d843658",
+      "content": {
+        "primary_entity": "VC喵",
+        "keyword1": "VC喵",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择 Clash 客户端：Windows 用 Clash Verge，macOS 用 ClashX Pro，iOS 用 Shadowrocket，Android 用 Clash Meta for Android。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量习惯选择版本，再按客户端文档导入订阅即可开始。",
+          "AI_CLOSING_TITLE": "选对版本，连接更省心",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档方案，覆盖 100GB 到 1000GB 月流量、3 到 20 台设备同时在线。旗舰版含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版支持企业定制路由与专属客户经理服务。",
+          "AI_FEATURES_INTRO": "从套餐用量、设备数量与订阅周期三个角度，快速判断适合的版本。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版 300GB、5 台设备；团队版 1000GB、20 台设备，按日常用量与同时在线设备数选择。",
+          "AI_FEATURE_TEXT_2": "旗舰版提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁；团队版增加 VIP 专属高带宽节点，适合多人共用或高带宽场景。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更划算：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用可选年付降低月均成本。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选",
+          "AI_FEATURE_TITLE_2": "按线路与场景选",
+          "AI_FEATURE_TITLE_3": "按月付或年付选",
+          "AI_GUIDE_INTRO": "先确定套餐，再查看设备适配要求，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "VC喵提供 Clash 订阅服务，按设备数量与月流量划分基础版、旗舰版和团队版。选择对应客户端导入订阅后，即可管理节点与线路，满足日常浏览、流媒体与游戏加速等不同场景。",
+          "AI_HERO_SUBTITLE": "按设备与流量选择套餐",
+          "AI_HIGHLIGHT_1": "三档套餐灵活选择",
+          "AI_HIGHLIGHT_2": "年付节省更多",
+          "AI_HIGHLIGHT_3": "多平台客户端支持",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；年付分别只需 ¥150、¥350、¥850，可按设备数量与月流量对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版与团队版中确定版本。",
+          "AI_STEP_TEXT_2": "确认所使用的系统与 Clash 客户端，检查设备是否满足套餐的同时在线数量要求。",
+          "AI_STEP_TEXT_3": "依照对应客户端的文档导入订阅链接，完成节点配置后即可使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "VC喵 Clash 加速服务",
+          "AI_FAQ_ANSWER_1": "基础版适合手机加电脑 2 至 3 台设备、每月流量 100GB 以内的轻量使用；若常用流媒体或需要游戏加速，可考虑旗舰版。",
+          "AI_FAQ_ANSWER_2": "旗舰版每月 300GB、可 5 台设备在线；团队版每月 1000GB、可 20 台设备在线，并支持企业定制路由。",
+          "AI_FAQ_ANSWER_3": "年付比月付更省，基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，相当于按月付费的折扣价。",
+          "AI_FAQ_ANSWER_4": "先确认设备系统与数量，再从客户端文档下载对应客户端，导入订阅地址后即可连接。不同平台适配情况以客户端文档为准。",
+          "AI_FAQ_ANSWER_5": "流量用尽后可在下一计费周期恢复，也可升级套餐；日常流媒体与网页浏览较多时建议选流量更大的套餐。",
+          "AI_FAQ_INTRO": "套餐对比、设备限制与订阅导入。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版和团队版在设备数上有何区别？",
+          "AI_FAQ_QUESTION_3": "年付与月付价格差多少？",
+          "AI_FAQ_QUESTION_4": "如何为不同设备配置客户端？",
+          "AI_FAQ_QUESTION_5": "流量用完后怎么办？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ptqfp.cn",
+    "host": "ptqfp.cn"
+  },
+  "file_hashes": {
+    "index.html": "aeddf4bae0f10da8b4ec67f87fd72615402da01d2d6fabd20db8c32c653ccd97",
+    "sitemap.xml": "747851515c2eb21bde3df70ed3a2b209be281cdc69fd1de7fc72440467e0bea2",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6dfba762126844debb8e27a6788b3e77e319975f8b1fd819d6a21b4d9ba109c3",
+    "robots.txt": "8af31ec756f5610af418d97efed92404f001560ae1e066e4f44d2eea8207b077",
+    "c58349b2dcdfe4881fa3d5565c8258a7.txt": "68b5fe23246712a1a3793b741a6d569f1c97385787683abdd08b903b1fca34eb"
+  },
+  "revision": "5ceeb787ac24db44790427bcb6248dc400a536e413d577ec70df77b6f3402190"
+}
